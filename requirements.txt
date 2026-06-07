@@ -1,0 +1,11 @@
+python-magic
+PyMuPDF
+python-docx
+python-pptx
+openpyxl
+pytesseract
+Pillow
+PyYAML
+defusedxml
+tomli
+pytest
